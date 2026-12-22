@@ -4,16 +4,20 @@
 
 <img src="media/combat.jpg" alt="Megablock Legends development build: a Gunner fights a raider in an isometric maintenance workshop, with health, ammo, ability slots and a minimap on screen" width="100%">
 
-<sub>In-game capture from the current development build. Not yet released.</sub>
+<sub>In-game capture from an earlier development build.</sub>
+
+**[Download the playtest demo for Windows](https://github.com/bVan566/megablock-legends-showcase/releases/download/v0.2.0-playtest-demo.1/MegablockLegends_PlaytestDemo_1c6155a_Win64.zip)** (ZIP) · [Release notes](https://github.com/bVan566/megablock-legends-showcase/releases/tag/v0.2.0-playtest-demo.1) · [Send feedback](https://github.com/bVan566/megablock-legends-showcase/issues)
+
+A work-in-progress public playtest: the Gunner, repeatable contracts and endless Deep Delves. Extract the ZIP and run `MegablockLegendsDemo.exe`.
 
 | | |
 | --- | --- |
 | **What is it?** | A single-player action roguelike. You're a mercenary in a gritty city: take contracts, descend into the Megablocks (huge procedural building interiors beneath the city), fight, loot, and decide when to bank your gains or risk going deeper. |
 | **Why make it?** | Because I wanted to play it. It mixes the run-based tension of a roguelike with the long-term character growth of a tabletop RPG, in a world where technology and magic are just tools of the trade. |
 | **What can it do today?** | The playable prototype has real-time isometric combat, two playable archetypes, procedural floors, loot and equipment, a safehouse between runs, character progression, menus, controller support and produced audio. |
-| **Can I see it?** | Screenshots and artwork below. A public build isn't available yet. |
-| **Status** | In active development. Private Windows test builds go to invited testers only. |
-| **The code?** | The Unity project is private. This repository is a showcase only: images and descriptions, no source and no builds. |
+| **Can I see it?** | Yes. There's a [public playtest demo](https://github.com/bVan566/megablock-legends-showcase/releases/tag/v0.2.0-playtest-demo.1) for Windows, with the Gunner only. Screenshots and artwork are below. |
+| **Status** | In active development. The first public playtest demo is out; it is unfinished and will change. |
+| **The code?** | The Unity project is private. This repository holds images, descriptions and the playtest demo download, not the source. |
 
 ---
 
@@ -29,7 +33,9 @@
 
 There are no locked classes. An archetype is where you *start*, not what you're stuck being.
 
-## Two archetypes, playable now
+## Two archetypes
+
+The playtest demo has the Gunner. The Technomage is playable in development builds.
 
 <table>
 <tr>
@@ -72,12 +78,12 @@ The look is retro-inspired and industrial: chunky low-poly characters, pixel-art
 - **Built so far:** about two dozen milestones, each designed, approved, built on its own branch and tested before merging. They cover camera and movement, combat and combat states, procedural floors, salvage and mods, equipment and loot, deep runs, controls and inventory, player menus, a standalone Windows build, and produced audio.
 - **Now:** **District 1**, the first real slice of the persistent city. An opening apartment connected to the hub is running in development builds, and the district's layout plan is in review.
 - **Next:** more of the city, and the rest of the archetypes.
-- **Playtesting:** private and invite-only, on Windows. If you'd like to be considered for a future playtest, get in touch through [bvansystems.com](https://bvansystems.com/collaborate).
+- **Playtesting:** open to everyone through the [playtest demo](https://github.com/bVan566/megablock-legends-showcase/releases/tag/v0.2.0-playtest-demo.1), on Windows. Tell us where you got stuck, what felt good in combat, and what made you run another Delve or stop, in [Issues](https://github.com/bVan566/megablock-legends-showcase/issues).
 
 ## Notes
 
 - *Megablock Legends* is the working development title.
-- All rights reserved. The images here are shared for viewing only and may not be reused without permission.
+- All rights reserved. The images here are shared for viewing only and may not be reused without permission. The demo is free to download and play; please link here rather than re-uploading it.
 - More about the project: [bvansystems.com/creations/megablock-legends](https://bvansystems.com/creations/megablock-legends).
 
 ---
